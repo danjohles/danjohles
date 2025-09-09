@@ -1,4 +1,4 @@
-### DanJohles' GitHub Profile
+### Danjohles' GitHub Profile
 
 ---
 
