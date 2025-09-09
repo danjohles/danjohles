@@ -1,13 +1,8 @@
-# DanJohles' GitHub Profile Configuration
+### DanJohles' GitHub Profile
 
-This repository contains configuration files that customize my GitHub profile and automate certain workflows.
+---
 
-## What's Included
-
-* **GitHub Actions Workflows:** Automations for tasks such as CI/CD, issue management, or profile updates.
-* **Profile Customization:** Any files or settings that help shape my developer presence on GitHub.
-
-## About Me
+### About Me
 
 I'm a developer with a passion for building cool things.
 
@@ -17,4 +12,9 @@ I'm a developer with a passion for building cool things.
 
 ---
 
-Feel free to explore!
+### Skills & Technologies
+
+* **Languages:** C#, C++, JavaScript, TypeScript, Python, Java
+* **Frameworks/Libraries:** React, .NET, Roslyn, Vulkan
+* **Platforms:** Android, Web, Linux/Windows
+* **Tools:** Git, Docker
